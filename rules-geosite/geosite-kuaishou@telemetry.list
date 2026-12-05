@@ -1,0 +1,7 @@
+# NAME: geosite-kuaishou@telemetry
+# UPDATED: 2026-12-05 05:53:43
+# DOMAIN: 3
+# TOTAL: 3
+DOMAIN,apilog-web.acfun.cn
+DOMAIN,log-sdk.gifshow.com
+DOMAIN,wlog.kuaishou.com

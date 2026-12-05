@@ -1,0 +1,7 @@
+# NAME: geosite-firebase@cn
+# UPDATED: 2026-12-05 05:53:43
+# DOMAIN: 3
+# TOTAL: 3
+DOMAIN,crashlyticsreports-pa.googleapis.com
+DOMAIN,firebase-settings.crashlytics.com
+DOMAIN,update.crashlytics.com
