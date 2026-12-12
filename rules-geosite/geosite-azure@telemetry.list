@@ -1,0 +1,8 @@
+# NAME: geosite-azure@telemetry
+# UPDATED: 2026-12-12 13:34:05
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 1
+# TOTAL: 3
+DOMAIN,dc.applicationinsights.azure.com
+DOMAIN,live.applicationinsights.azure.com
+DOMAIN-SUFFIX,in.applicationinsights.azure.com

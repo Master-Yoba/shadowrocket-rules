@@ -1,0 +1,5 @@
+# NAME: geosite-category-entertainment-cn@cn
+# UPDATED: 2026-12-12 13:33:32
+# URL-REGEX: 1
+# TOTAL: 1
+URL-REGEX,^.+-mihayo\.akamaized\.net$

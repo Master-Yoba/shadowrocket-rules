@@ -1,0 +1,10 @@
+# NAME: geosite-avito
+# UPDATED: 2026-12-12 13:34:05
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 4
+# TOTAL: 5
+DOMAIN,stats.avito.ru
+DOMAIN-SUFFIX,avito.com
+DOMAIN-SUFFIX,avito.ru
+DOMAIN-SUFFIX,avito.st
+DOMAIN-SUFFIX,avito.tech
