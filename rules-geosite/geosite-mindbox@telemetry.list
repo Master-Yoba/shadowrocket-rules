@@ -1,0 +1,6 @@
+# NAME: geosite-mindbox@telemetry
+# UPDATED: 2026-12-19 03:45:25
+# DOMAIN: 2
+# TOTAL: 2
+DOMAIN,sentry.mindbox.ru
+DOMAIN,sentry.popmechanic.ru
