@@ -1,0 +1,34 @@
+# NAME: geosite-geolocation-!cn@telemetry
+# UPDATED: 2027-01-02 04:45:00
+# DOMAIN: 13
+# DOMAIN-SUFFIX: 16
+# TOTAL: 29
+DOMAIN,copilot-telemetry-service.githubusercontent.com
+DOMAIN,copilot-telemetry.githubusercontent.com
+DOMAIN,dc.services.visualstudio.com
+DOMAIN,firebaselogging-pa.googleapis.com
+DOMAIN,firebaselogging.googleapis.com
+DOMAIN,http-intake.logs.us5.datadoghq.com
+DOMAIN,incoming-telemetry.thunderbird.net
+DOMAIN,incoming.telemetry.mozilla.org
+DOMAIN,o1158394.ingest.us.sentry.io
+DOMAIN,rt.services.visualstudio.com
+DOMAIN,sentry.ppy.sh
+DOMAIN,stats.wordpress.com
+DOMAIN,stats.wp.com
+DOMAIN-SUFFIX,adobestats.io
+DOMAIN-SUFFIX,akstat.io
+DOMAIN-SUFFIX,analytics-sg.tiktok.com
+DOMAIN-SUFFIX,analytics.tiktok.com
+DOMAIN-SUFFIX,applicationinsights.azure.com
+DOMAIN-SUFFIX,applicationinsights.io
+DOMAIN-SUFFIX,applicationinsights.net
+DOMAIN-SUFFIX,aria.ms
+DOMAIN-SUFFIX,cafe.github.com
+DOMAIN-SUFFIX,cloudflareinsights.com
+DOMAIN-SUFFIX,collector.github.com
+DOMAIN-SUFFIX,data.microsoft.com
+DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
+DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
+DOMAIN-SUFFIX,paypalbeacon.com
+DOMAIN-SUFFIX,telemetry.microsoft.com

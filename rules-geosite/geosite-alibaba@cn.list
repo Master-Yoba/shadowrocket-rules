@@ -1,0 +1,8 @@
+# NAME: geosite-alibaba@cn
+# UPDATED: 2027-01-02 04:44:43
+# DOMAIN: 4
+# TOTAL: 4
+DOMAIN,account-cn.alibabacloud.com
+DOMAIN,api.alibabacloud.com
+DOMAIN,cn.alibabacloud.com
+DOMAIN,status.alibabacloud.com

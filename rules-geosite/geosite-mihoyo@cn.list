@@ -1,0 +1,5 @@
+# NAME: geosite-mihoyo@cn
+# UPDATED: 2027-01-02 04:45:04
+# URL-REGEX: 1
+# TOTAL: 1
+URL-REGEX,^.+-mihayo\.akamaized\.net$

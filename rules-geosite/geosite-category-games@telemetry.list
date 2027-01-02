@@ -1,0 +1,9 @@
+# NAME: geosite-category-games@telemetry
+# UPDATED: 2027-01-02 04:45:00
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 3
+# TOTAL: 4
+DOMAIN,sentry.ppy.sh
+DOMAIN-SUFFIX,insights-collector.gog.com
+DOMAIN-SUFFIX,log-upload-os.hoyoverse.com
+DOMAIN-SUFFIX,log-upload.mihoyo.com

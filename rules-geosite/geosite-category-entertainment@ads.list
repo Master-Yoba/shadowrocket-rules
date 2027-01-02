@@ -1,0 +1,16 @@
+# NAME: geosite-category-entertainment@ads
+# UPDATED: 2027-01-02 04:45:03
+# DOMAIN: 4
+# DOMAIN-SUFFIX: 7
+# TOTAL: 11
+DOMAIN,adeventtracker.spotify.com
+DOMAIN,adstudio-assets.scdn.co
+DOMAIN,bloodhound.spotify.com
+DOMAIN,disney.my.sentry.io
+DOMAIN-SUFFIX,ads-api.tiktok.com
+DOMAIN-SUFFIX,ads-pixiv.net
+DOMAIN-SUFFIX,ads-sg.tiktok.com
+DOMAIN-SUFFIX,ads.tiktok.com
+DOMAIN-SUFFIX,ads.youtube.com
+DOMAIN-SUFFIX,insights-collector.gog.com
+DOMAIN-SUFFIX,log-upload-os.hoyoverse.com

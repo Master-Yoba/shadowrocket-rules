@@ -1,0 +1,6 @@
+# NAME: geosite-mozilla@telemetry
+# UPDATED: 2027-01-02 04:45:00
+# DOMAIN: 2
+# TOTAL: 2
+DOMAIN,incoming-telemetry.thunderbird.net
+DOMAIN,incoming.telemetry.mozilla.org

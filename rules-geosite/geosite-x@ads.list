@@ -1,0 +1,8 @@
+# NAME: geosite-x@ads
+# UPDATED: 2027-01-02 04:45:21
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 1
+# TOTAL: 3
+DOMAIN,ads-api.twitter.com
+DOMAIN,o30969.ingest.us.sentry.io
+DOMAIN-SUFFIX,ads-twitter.com
